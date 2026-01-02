@@ -1,0 +1,60 @@
+Manifest-Version: 1.0
+Main-Class: 
+Class-Path: jersey-server-2.40.jar objenesis-2.5.1.jar jackson-core-2.14
+ .2.jar commons-math3-3.6.1.jar activation-1.1.1.jar netty-handler-proxy
+ -4.1.96.Final.jar netty-handler-4.1.96.Final.jar netty-transport-4.1.96
+ .Final.jar jakarta.validation-api-2.0.2.jar guava-16.0.1.jar slf4j-api-
+ 1.7.36.jar aircompressor-0.25.jar commons-lang3-3.12.0.jar jersey-clien
+ t-2.40.jar commons-logging-1.1.3.jar curator-recipes-2.13.0.jar spark-s
+ ketch_2.13-3.5.0.jar spark-sql-api_2.13-3.5.0.jar spark-tags_2.13-3.5.0
+ .jar netty-transport-native-unix-common-4.1.96.Final.jar spark-catalyst
+ _2.13-3.5.0.jar log4j-api-2.20.0.jar chill_2.13-0.10.0.jar annotations-
+ 17.0.0.jar arrow-memory-core-12.0.1.jar log4j-1.2-api-2.20.0.jar kryo-s
+ haded-4.0.2.jar janino-3.1.9.jar minlog-1.3.0.jar netty-transport-class
+ es-kqueue-4.1.96.Final.jar orc-shims-1.9.1.jar orc-mapreduce-1.9.1-shad
+ ed-protobuf.jar jackson-annotations-2.15.2.jar parquet-column-1.13.1.ja
+ r spark-network-shuffle_2.13-3.5.0.jar jakarta.inject-2.6.1.jar orc-cor
+ e-1.9.1-shaded-protobuf.jar avro-ipc-1.11.2.jar arrow-format-12.0.1.jar
+  paranamer-2.8.jar jackson-datatype-jsr310-2.15.1.jar netty-transport-n
+ ative-kqueue-4.1.96.Final-osx-aarch_64.jar javassist-3.29.2-GA.jar metr
+ ics-graphite-4.2.19.jar zookeeper-3.6.3.jar oro-2.0.8.jar commons-text-
+ 1.10.0.jar spark-common-utils_2.13-3.5.0.jar protobuf-java-3.19.6.jar n
+ etty-buffer-4.1.96.Final.jar commons-crypto-1.1.0.jar json4s-jackson_2.
+ 13-3.7.0-M11.jar py4j-0.10.9.7.jar log4j-slf4j2-impl-2.20.0.jar spark-n
+ etwork-common_2.13-3.5.0.jar scala-parser-combinators_2.13-2.3.0.jar ao
+ palliance-repackaged-2.6.1.jar parquet-jackson-1.13.1.jar jersey-common
+ -2.40.jar netty-codec-4.1.96.Final.jar netty-transport-classes-epoll-4.
+ 1.96.Final.jar datasketches-java-3.3.0.jar datasketches-memory-2.1.0.ja
+ r RoaringBitmap-0.9.45.jar netty-common-4.1.96.Final.jar compress-lzf-1
+ .1.2.jar stream-2.9.6.jar audience-annotations-0.5.0.jar zstd-jni-1.5.5
+ -4.jar netty-transport-native-epoll-4.1.96.Final-linux-aarch_64.jar uni
+ vocity-parsers-2.9.1.jar tink-1.9.0.jar snappy-java-1.1.10.3.jar common
+ s-codec-1.16.0.jar jakarta.annotation-api-1.3.5.jar hk2-locator-2.6.1.j
+ ar metrics-json-4.2.19.jar netty-transport-native-epoll-4.1.96.Final-li
+ nux-x86_64.jar rocksdbjni-8.3.2.jar jcl-over-slf4j-2.0.7.jar metrics-co
+ re-4.2.19.jar netty-codec-http2-4.1.96.Final.jar ivy-2.5.1.jar jul-to-s
+ lf4j-2.0.7.jar jsr305-3.0.0.jar parquet-encoding-1.13.1.jar spark-core_
+ 2.13-3.5.0.jar jakarta.servlet-api-4.0.3.jar commons-compress-1.23.0.ja
+ r hive-storage-api-2.8.1.jar xz-1.9.jar joda-time-2.12.5.jar jackson-da
+ tabind-2.15.2.jar hk2-api-2.6.1.jar jackson-module-scala_2.13-2.15.2.ja
+ r xbean-asm9-shaded-4.23.jar hadoop-client-runtime-3.3.4.jar gson-2.10.
+ 1.jar curator-client-2.13.0.jar metrics-jvm-4.2.19.jar flatbuffers-java
+ -1.12.0.jar arrow-vector-12.0.1.jar json4s-core_2.13-3.7.0-M11.jar spar
+ k-kvstore_2.13-3.5.0.jar leveldbjni-all-1.8.jar scala-xml_2.13-2.1.0.ja
+ r netty-codec-http-4.1.96.Final.jar scala-library-2.13.12.jar json4s-sc
+ alap_2.13-3.7.0-M11.jar lz4-java-1.8.0.jar osgi-resource-locator-1.0.3.
+ jar jakarta.ws.rs-api-2.1.6.jar netty-all-4.1.96.Final.jar netty-transp
+ ort-native-kqueue-4.1.96.Final-osx-x86_64.jar avro-mapred-1.11.2.jar je
+ rsey-container-servlet-core-2.40.jar log4j-core-2.20.0.jar json4s-ast_2
+ .13-3.7.0-M11.jar scala-reflect-2.13.8.jar hk2-utils-2.6.1.jar curator-
+ framework-2.13.0.jar netty-resolver-4.1.96.Final.jar hadoop-client-api-
+ 3.3.4.jar parquet-format-structures-1.13.1.jar threeten-extra-1.7.1.jar
+  jersey-container-servlet-2.40.jar chill-java-0.10.0.jar commons-collec
+ tions-3.2.2.jar commons-collections4-4.4.jar spark-sql_2.13-3.5.0.jar n
+ etty-codec-socks-4.1.96.Final.jar spark-launcher_2.13-3.5.0.jar avro-1.
+ 11.2.jar commons-io-2.13.0.jar scala-parallel-collections_2.13-1.0.4.ja
+ r parquet-common-1.13.1.jar shims-0.9.45.jar spark-unsafe_2.13-3.5.0.ja
+ r arrow-memory-netty-12.0.1.jar parquet-hadoop-1.13.1.jar metrics-jmx-4
+ .2.19.jar jersey-hk2-2.40.jar pickle-1.3.jar zookeeper-jute-3.6.3.jar a
+ ntlr4-runtime-4.9.3.jar commons-compiler-3.1.9.jar
+
